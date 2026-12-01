@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>MINI JAM 1: BREAK OUT</title>
+<style>
+/* 4 colors only: #0b0e14 #2b3a55 #8aa1c9 #e8f0ff */
+:root { --c0:#0b0e14; --c1:#2b3a55; --c2:#8aa1c9; --c3:#e8f0ff; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--c0); color: var(--c2); font: 16px/1.4 "Courier New", monospace; image-rendering: pixelated; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
+h1 { color: var(--c3); font-size: 40px; letter-spacing: 6px; margin: 0 0 4px; text-shadow: 4px 4px 0 var(--c1); }
+.sub { margin: 0 0 28px; letter-spacing: 2px; }
+.rules { border: 4px solid var(--c1); padding: 10px 14px; margin-bottom: 28px; }
+.rules b { color: var(--c3); }
+.card { display: block; border: 4px solid var(--c1); background: var(--c0); color: var(--c2); text-decoration: none; padding: 14px 16px; margin-bottom: 16px; box-shadow: 6px 6px 0 var(--c1); transition: transform .08s steps(2), box-shadow .08s steps(2), border-color .08s steps(2); }
+.card:hover, .card:focus { transform: translate(-3px,-3px); box-shadow: 9px 9px 0 var(--c2); border-color: var(--c2); outline: none; }
+.card:active { transform: translate(4px,4px); box-shadow: 2px 2px 0 var(--c2); }
+.card h2 { color: var(--c3); margin: 0 0 4px; font-size: 24px; letter-spacing: 4px; }
+.card .n { color: var(--c1); background: var(--c3); padding: 0 6px; margin-right: 8px; }
+.card p { margin: 2px 0; }
+.card .keys { color: var(--c3); }
+.card .go { float: right; color: var(--c3); letter-spacing: 3px; }
+.card:hover .go { animation: blink .5s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+footer { margin-top: 28px; border-top: 4px solid var(--c1); padding-top: 12px; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>BREAK OUT</h1>
+  <p class="sub">MINI JAM 1 &middot; 7 SMALL GAMES</p>
+  <div class="rules"><b>THE RULES:</b> theme BREAK OUT. exactly 4 colors in every game. a 128x128 pixel grid, scaled by whole numbers. plain C99 + raylib, built to the web.</div>
+
+  <a class="card" href="jailbrick/index.html">
+    <span class="go">PLAY &gt;</span>
+    <h2><span class="n">1</span>JAILBRICK</h2>
+    <p>you are the ball. smash out of the brick cell before the wardens bat you back in.</p>
+    <p class="keys">LEFT/RIGHT or A/D: steer &middot; R: restart</p>
+  </a>
+
+  <a class="card" href="chickcrack/index.html">
+    <span class="go">PLAY &gt;</span>
+    <h2><span class="n">2</span>CHICK CRACK</h2>
+    <p>you are a chick in an egg. peck the shell open, but not while mama hen sits on it.</p>
+    <p class="keys">LEFT/RIGHT: walk &middot; SPACE or Z: peck</p>
+  </a>
+
+  <a class="card" href="lightsout/index.html">
+    <span class="go">PLAY &gt;</span>
+    <h2><span class="n">3</span>LIGHTS OUT</h2>
+    <p>a prison break. cut the power to slip past the guards, but in the dark you can't see the walls.</p>
+    <p class="keys">ARROWS/WASD: move &middot; SPACE: cut the power</p>
+  </a>
+
+  <a class="card" href="riotwall/index.html">
+    <span class="go">PLAY &gt;</span>
+    <h2><span class="n">4</span>RIOT WALL</h2>
+    <p>jailbrick's mirror. the bricks are breaking out! smash them with the ball or bat them back up.</p>
+    <p class="keys">LEFT/RIGHT or A/D: paddle &middot; SPACE: launch</p>
+  </a>
+
+  <a class="card" href="digout/index.html">
+    <span class="go">PLAY &gt;</span>
+    <h2><span class="n">5</span>DIG OUT</h2>
+    <p>a prison break with a spoon. few digs per night, the tunnel stays. drop or push a rock to plug the water and reach the exit.</p>
+    <p class="keys">ARROWS or WASD: walk, dig, push &middot; R: restart level</p>
+  </a>
+
+  <a class="card" href="tankbreak/index.html">
+    <span class="go">PLAY &gt;</span>
+    <h2><span class="n">6</span>TANK BREAK</h2>
+    <p>a pet-store fish leaps bowl to bowl toward the sea. charge, aim, don't dry out.</p>
+    <p class="keys">HOLD SPACE: charge and leap &middot; LEFT/RIGHT: aim &middot; R: restart room</p>
+  </a>
+
+  <a class="card" href="scrapout/index.html">
+    <span class="go">PLAY &gt;</span>
+    <h2><span class="n">7</span>SCRAP OUT</h2>
+    <p>a scrap robot blasts out of the recycling factory. juice showcase: pickups (spread, rail, overdrive), flash, kick, shake, scorch, boom.</p>
+    <p class="keys">ARROWS: move &middot; HOLD Z/SPACE: fire (locks facing) &middot; R: restart</p>
+  </a>
+
+  <footer>click the game, then press ENTER to start. sound needs a first key press in the browser.</footer>
+</main>
+</body>
+</html>
